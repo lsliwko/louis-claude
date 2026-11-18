@@ -15,7 +15,7 @@ Then read `.claude/skills/kids-mini-games/SKILL.md` for the rules and `docs/tool
 
 - Live at https://lsliwko.github.io/louis-claude/. Latest work is all pushed to `main`; deploys succeed.
 - Games on the menu (all blue tiles):
-  - **Tricky Words** (`tricky-words/`): say the shown word. Words: I, be, me, we, to, he, she, the, do, of, all, are, was. New-words batch `NEW = the, of, all, are`. Two mistakes allowed.
+  - **Tricky Words** (`tricky-words/`): say the shown word. Words: I, be, me, we, to, he, she, the, do, of, all, are, you, was. New-words batch `NEW = the, are, all, you` (18 Nov; "you" added then). Two mistakes allowed.
   - **Maths** (`maths/`): times (2–10, levels 2–5 → 2–7 → 2–10) and adding (levels 0–5 … 0–25), 4 answers in a 2×2 grid, one mistake allowed, levels go up and down with how he does.
   - All pages: held sideways, a turn-the-phone-upright cover shows (web pages can't lock rotation; told the user about Portrait Orientation Lock in Control Centre).
   - Reading and Scribble open with ▶; every button but home is faded and disabled until it's tapped (user's request, 6 Nov). Tricky Words and Maths have no ▶ (their first tap is a real tap).
